@@ -70,7 +70,7 @@ const images = [
 const galleryItems = images
   .map(
     image => `<li class="gallery-item">
-  <a class="gallery-link" href="${image.original}" data-description="${image.description}" data-height="640px">
+  <a class="gallery-link" href="${image.original}" data-description="${image.description}">
     <img
       class="gallery-image"
       src="${image.preview}"
