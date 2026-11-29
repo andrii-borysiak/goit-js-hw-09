@@ -95,7 +95,6 @@ lightbox.on('open', () => {
   document
     .querySelector('.gcontainer')
     .insertAdjacentHTML('afterbegin', `<div class="slide-counter"></div>`);
-  document.querySelector('');
 });
 
 lightbox.on('slide_changed', ({ current }) => {
