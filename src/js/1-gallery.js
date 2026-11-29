@@ -99,7 +99,6 @@ lightbox.on('open', () => {
 
 lightbox.on('slide_changed', ({ current }) => {
   const { slideIndex, slideNode } = current;
-  console.log(slideIndex + 1);
   document.querySelector('.slide-counter').textContent =
     `${slideIndex + 1}/${document.querySelectorAll('.gallery-link').length}`;
 });
